@@ -256,7 +256,8 @@ class _CategoryTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return GestureDetector(
-      onTap: () {},
+      onTap: () =>
+          Navigator.pushNamed(context, '/category', arguments: category),
       child: Container(
         decoration: BoxDecoration(
           color: color,

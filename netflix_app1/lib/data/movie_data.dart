@@ -22,9 +22,9 @@ class MovieData {
       id: 2,
       title: 'The Crown',
       backdropUrl:
-          'https://image.tmdb.org/t/p/w1280/93VnVhECM8jOp7GAMothT4VKpZi.jpg',
+          'https://media.themoviedb.org/t/p/w1066_and_h600_face/8VXhcrl5z2I1zEU9X3pkkNrZlD.jpg',
       posterUrl:
-          'https://image.tmdb.org/t/p/w500/gKl3vDPJFOoM4DBeVfZbNLGVqax.jpg',
+          'https://media.themoviedb.org/t/p/w600_and_h900_face/1M876KPjulVwppEpldhdc8V4o68.jpg',
       overview:
           'Follows the political rivalries and romance of Queen Elizabeth II\'s reign and the events that shaped the second half of the 20th century.',
       rating: 8.6,
@@ -32,6 +32,7 @@ class MovieData {
       duration: '6 Seasons',
       genres: ['Drama', 'History'],
       isTrending: true,
+      trailerUrl: 'https://www.youtube.com/watch?v=JWtnJjn6ng0',
     ),
     Movie(
       id: 3,
@@ -48,6 +49,7 @@ class MovieData {
       genres: ['Comedy', 'Fantasy', 'Horror'],
       isNew: true,
       isTrending: true,
+      trailerUrl: 'https://www.youtube.com/watch?v=03u4xyj0TH4',
     ),
     Movie(
       id: 4,
@@ -63,20 +65,22 @@ class MovieData {
       duration: '2 Seasons',
       genres: ['Thriller', 'Drama', 'Action'],
       isTrending: true,
+      trailerUrl: 'https://www.youtube.com/watch?v=oqxAJKy0ii4',
     ),
     Movie(
       id: 5,
       title: 'Ozark',
       backdropUrl:
-          'https://image.tmdb.org/t/p/w1280/pCGyPEoUaD0aDauHdAzLvfUg4Ls.jpg',
+          'https://media.themoviedb.org/t/p/w1066_and_h600_face/aatG9iVAUL7U7OyFEmupESpOrD2.jpg',
       posterUrl:
-          'https://image.tmdb.org/t/p/w500/xQGRMsMBMtJxB7S6fOUNmMFerES.jpg',
+          'https://media.themoviedb.org/t/p/w600_and_h900_face/pCGyPVrI9Fzw6rE1Pvi4BIXF6ET.jpg',
       overview:
           'A financial advisor drags his family from Chicago to the Missouri Ozarks, where he must launder money for a dangerous drug cartel.',
       rating: 8.4,
       year: '2022',
       duration: '4 Seasons',
       genres: ['Drama', 'Crime', 'Thriller'],
+      trailerUrl: 'https://www.youtube.com/watch?v=5hAXVqrljbs',
     ),
     Movie(
       id: 6,
@@ -91,28 +95,30 @@ class MovieData {
       year: '2021',
       duration: '5 Parts',
       genres: ['Action', 'Crime', 'Drama'],
+      trailerUrl: 'https://www.youtube.com/watch?v=_InqQJRqGW4',
     ),
     Movie(
       id: 7,
       title: 'Dark',
       backdropUrl:
-          'https://image.tmdb.org/t/p/w1280/apbrbWs5M0qPFMRMTEHNiAFkfbZ.jpg',
+          'https://media.themoviedb.org/t/p/w600_and_h900_face/apbrbWs8M9lyOpJYU5WXrpFbk1Z.jpg',
       posterUrl:
-          'https://image.tmdb.org/t/p/w500/5LoHuHSHlJScFAUhMjJcEVAWbqZ.jpg',
+          'https://media.themoviedb.org/t/p/w600_and_h900_face/apbrbWs8M9lyOpJYU5WXrpFbk1Z.jpg',
       overview:
           'A missing child sets four families on a frantic hunt for answers as they unearth a sinister time travel conspiracy spanning several generations.',
       rating: 8.8,
       year: '2020',
       duration: '3 Seasons',
       genres: ['Sci-Fi', 'Mystery', 'Thriller'],
+      trailerUrl: 'https://www.youtube.com/watch?v=cq2iTHoLrt0',
     ),
     Movie(
       id: 8,
       title: 'Bridgerton',
       backdropUrl:
-          'https://image.tmdb.org/t/p/w1280/or06FN3Dka5tukK1e9sl16pB3iy.jpg',
+          'https://media.themoviedb.org/t/p/w1066_and_h600_face/6umsRLI7t0ydFwCl0JNEIO0q2LH.jpg',
       posterUrl:
-          'https://image.tmdb.org/t/p/w500/luoKpgVwi1E5nQsi7W0UuKHu2Rq.jpg',
+          'https://media.themoviedb.org/t/p/w600_and_h900_face/uXTg565ahu9RwonCX1V2Hex1NU6.jpg',
       overview:
           'The eight close-knit siblings of the Bridgerton family look for love and happiness in London high society.',
       rating: 7.3,
@@ -120,6 +126,7 @@ class MovieData {
       duration: '3 Seasons',
       genres: ['Drama', 'Romance', 'History'],
       isNew: true,
+      trailerUrl: 'https://www.youtube.com/watch?v=IqaXNwAzSmQ',
     ),
     Movie(
       id: 9,
@@ -134,12 +141,13 @@ class MovieData {
       year: '2021',
       duration: '3 Seasons',
       genres: ['Fantasy', 'Action', 'Adventure'],
+      trailerUrl: 'https://www.youtube.com/watch?v=ndl1W4ltcmg',
     ),
     Movie(
       id: 10,
       title: 'Narcos',
       backdropUrl:
-          'https://image.tmdb.org/t/p/w1280/4Ek3LRFh8dLPPPpe8PAdBrYkbUl.jpg',
+          'https://media.themoviedb.org/t/p/w1066_and_h600_face/y9ekzkPFmWSqUU3Kj0wHmYUM8qu.jpg',
       posterUrl:
           'https://image.tmdb.org/t/p/w500/rTmal9fDbwh5F0waol2hq35U4ah.jpg',
       overview:
@@ -148,12 +156,13 @@ class MovieData {
       year: '2017',
       duration: '3 Seasons',
       genres: ['Crime', 'Drama', 'Biography'],
+      trailerUrl: 'https://www.youtube.com/watch?v=RNWAKZzgbp4',
     ),
     Movie(
       id: 11,
       title: 'Black Mirror',
       backdropUrl:
-          'https://image.tmdb.org/t/p/w1280/7Yn8RPNQKX8e9CtQnJBd2sTnNs1.jpg',
+          'https://media.themoviedb.org/t/p/w1066_and_h600_face/dg3OindVAGZBjlT3xYKqIAdukPL.jpg',
       posterUrl:
           'https://image.tmdb.org/t/p/w500/7PRddO7z7mcPi21nZTCMGShAyy1.jpg',
       overview:
@@ -163,20 +172,22 @@ class MovieData {
       duration: '6 Seasons',
       genres: ['Sci-Fi', 'Thriller', 'Drama'],
       isNew: true,
+      trailerUrl: 'https://www.youtube.com/watch?v=V0XOApF5nLU',
     ),
     Movie(
       id: 12,
       title: 'The Umbrella Academy',
       backdropUrl:
-          'https://image.tmdb.org/t/p/w1280/scZlQQqnAHMBvHGqSMkKQsJn3pe.jpg',
+          'https://media.themoviedb.org/t/p/w1066_and_h600_face/gHJhN9AJV4PmJ7YpLFa9ldDWuG8.jpg',
       posterUrl:
-          'https://image.tmdb.org/t/p/w500/scZlQQqnAHMBvHGqSMkKQsJn3pe.jpg',
+          'https://media.themoviedb.org/t/p/w600_and_h900_face/qhcwrnnCnN8NE1N6XXKHFmveJR9.jpg',
       overview:
           'A dysfunctional family of superheroes comes together to solve the mystery of their father\'s death, the threat of the apocalypse.',
       rating: 7.9,
       year: '2022',
       duration: '3 Seasons',
       genres: ['Sci-Fi', 'Action', 'Comedy'],
+      trailerUrl: 'https://www.youtube.com/watch?v=0DAmWHxeoKw',
     ),
   ];
 
